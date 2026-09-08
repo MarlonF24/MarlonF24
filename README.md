@@ -1,4 +1,4 @@
-# Hi, I'm Marlon Fendler
+# Marlon Fendler
 
 **Data Science & AI Student @ Leiden University (LIACS)** & *KHMW Young Talent Award Recipient.*
 
