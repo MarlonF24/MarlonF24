@@ -11,7 +11,7 @@
 ---
 
 ### 🚀 Featured Projects
-
+* **[Wordrace](https://github.com/MarlonF24/wordrace):** [Play](wordrace.duckdns.org) WikiRace but for dictionary definitions. Let a search agent give you hints.
 * **[Battleship](https://github.com/MarlonF24/battleship):** A real-time, full-stack web-app to [play](https://battleships-app-marlon-31537f00.koyeb.app/) battleships.
 * **[Simulation Game](https://github.com/MarlonF24/simulation_game):** University Project. A full-stack simulation of agents in a grid environment.
 * **[Sightreading AI](https://github.com/MarlonF24/sightreading_ai):** A machine learning pipeline using a transformer model to generate piano exercises.
